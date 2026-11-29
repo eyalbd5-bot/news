@@ -1,23 +1,23 @@
 {
- "updated": "2026-11-29T17:13:36Z",
+ "updated": "2026-11-29T17:43:39Z",
  "topics": {
   "football": {
    "count": 1931,
    "with_body": 1860,
    "translated": 823,
-   "foreign": 963
+   "foreign": 964
   },
   "news": {
-   "count": 3744,
-   "with_body": 2622,
-   "translated": 1012,
-   "foreign": 1214
+   "count": 3745,
+   "with_body": 2624,
+   "translated": 1013,
+   "foreign": 1215
   },
   "ai": {
    "count": 210,
    "with_body": 196,
-   "translated": 105,
-   "foreign": 170
+   "translated": 104,
+   "foreign": 169
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "id": "ynet_sport",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "walla_sport",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 65,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "guardian_fb",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 58,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "id": "sky_fb",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   {
    "id": "walla",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "id": "walla_flash",
@@ -131,15 +131,15 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "id": "kan",
    "name": "כאן 11",
    "ok": true,
-   "count": 31,
+   "count": 0,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "maariv",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "id": "maariv_flash",
@@ -155,13 +155,13 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "bbc",
    "name": "BBC",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": null,
    "seconds": 0.2
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 144,
    "error": null,
-   "seconds": 0.4
+   "seconds": 1.2
   },
   {
    "id": "france24",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 24,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "npr",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.3
   },
   {
    "id": "techcrunch",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "wired",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.7
+   "seconds": 1.0
   },
   {
    "id": "ars",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1430,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "id": "googleai",
@@ -270,20 +270,20 @@
    "seconds": 0.7
   }
  ],
- "new": 68,
- "extracted": 61,
- "clusters": 321,
+ "new": 56,
+ "extracted": 52,
+ "clusters": 318,
  "removed_source_articles": 0,
  "excluded": 19,
  "extract_failed": 3,
  "translate": {
   "requests": 10,
-  "translated": 47,
-  "tokens": 58628,
+  "translated": 43,
+  "tokens": 61272,
   "errors": [],
   "skipped_no_key": false,
-  "pending_after": 407
+  "pending_after": 410
  },
- "pruned_bodies": 60,
- "seconds": 157.4
+ "pruned_bodies": 53,
+ "seconds": 129.6
 }
