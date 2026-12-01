@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-01T08:43:34Z",
+ "updated": "2026-12-01T09:13:37Z",
  "topics": {
   "football": {
-   "count": 1948,
-   "with_body": 1861,
-   "translated": 882,
-   "foreign": 969
+   "count": 1952,
+   "with_body": 1865,
+   "translated": 881,
+   "foreign": 968
   },
   "news": {
-   "count": 3724,
+   "count": 3722,
    "with_body": 2584,
-   "translated": 1106,
-   "foreign": 1227
+   "translated": 1105,
+   "foreign": 1226
   },
   "ai": {
    "count": 198,
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "walla_sport",
@@ -57,7 +57,7 @@
    "id": "bbc_fb",
    "name": "BBC Sport",
    "ok": true,
-   "count": 80,
+   "count": 79,
    "error": null,
    "seconds": 0.1
   },
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   {
    "id": "maariv_flash",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.2
   },
   {
    "id": "bbc",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "verge",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 1.3
+   "seconds": 0.0
   },
   {
    "id": "mittr",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "decoder",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1433,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "id": "googleai",
@@ -267,25 +267,23 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.1
   }
  ],
- "new": 51,
- "extracted": 44,
- "clusters": 305,
+ "new": 57,
+ "extracted": 50,
+ "clusters": 306,
  "removed_source_articles": 0,
- "excluded": 25,
- "extract_failed": 4,
+ "excluded": 23,
+ "extract_failed": 3,
  "translate": {
-  "requests": 8,
-  "translated": 38,
-  "tokens": 48505,
-  "errors": [
-   "gemini-flash-lite-latest HTTP 503"
-  ],
+  "requests": 7,
+  "translated": 34,
+  "tokens": 44840,
+  "errors": [],
   "skipped_no_key": false,
   "pending_after": 239
  },
- "pruned_bodies": 48,
- "seconds": 108.1
+ "pruned_bodies": 50,
+ "seconds": 91.1
 }
