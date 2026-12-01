@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-01T22:58:58Z",
+ "updated": "2026-12-01T23:33:39Z",
  "topics": {
   "football": {
-   "count": 1953,
-   "with_body": 1864,
-   "translated": 898,
+   "count": 1951,
+   "with_body": 1862,
+   "translated": 899,
    "foreign": 946
   },
   "news": {
-   "count": 3786,
-   "with_body": 2623,
-   "translated": 1177,
-   "foreign": 1234
+   "count": 3805,
+   "with_body": 2637,
+   "translated": 1180,
+   "foreign": 1238
   },
   "ai": {
-   "count": 204,
-   "with_body": 192,
-   "translated": 151,
-   "foreign": 161
+   "count": 205,
+   "with_body": 193,
+   "translated": 152,
+   "foreign": 162
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 1.3
+   "seconds": 0.5
   },
   {
    "id": "ynet_sport",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "walla_sport",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "id": "scores365",
@@ -57,9 +57,9 @@
    "id": "bbc_fb",
    "name": "BBC Sport",
    "ok": true,
-   "count": 69,
+   "count": 68,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.5
   },
   {
    "id": "guardian_fb",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.3
+   "seconds": 0.8
   },
   {
    "id": "ynet",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "id": "n12",
@@ -115,31 +115,31 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.3
   },
   {
    "id": "walla",
    "name": "וואלה",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "id": "walla_flash",
    "name": "וואלה מבזקים",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "seconds": 0.8
+   "seconds": 1.1
   },
   {
    "id": "kan",
    "name": "כאן 11",
    "ok": true,
-   "count": 26,
+   "count": 27,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.1
   },
   {
    "id": "maariv",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.4
   },
   {
    "id": "maariv_flash",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "guardian",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 146,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.6
   },
   {
    "id": "france24",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.7
   },
   {
    "id": "techcrunch",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "mittr",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "wired",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "decoder",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "id": "ars",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   {
    "id": "openai",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1434,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.5
   },
   {
    "id": "googleai",
@@ -270,27 +270,20 @@
    "seconds": 0.4
   }
  ],
- "new": 36,
- "extracted": 33,
- "clusters": 306,
+ "new": 61,
+ "extracted": 50,
+ "clusters": 310,
  "removed_source_articles": 0,
  "excluded": 26,
  "extract_failed": 3,
  "translate": {
-  "requests": 8,
-  "translated": 28,
-  "tokens": 37327,
-  "errors": [
-   "gemini-flash-lite-latest HTTP 503",
-   "gemini-flash-lite-latest HTTP 503",
-   "gemini-flash-lite-latest HTTP 503",
-   "gemini-flash-latest HTTP 503",
-   "gemini-flash-latest HTTP 503",
-   "gemini-flash-lite-latest HTTP 503"
-  ],
+  "requests": 9,
+  "translated": 40,
+  "tokens": 48486,
+  "errors": [],
   "skipped_no_key": false,
-  "pending_after": 124
+  "pending_after": 118
  },
- "pruned_bodies": 44,
- "seconds": 132.5
+ "pruned_bodies": 42,
+ "seconds": 119.9
 }
