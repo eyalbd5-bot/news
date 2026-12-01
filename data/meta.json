@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-01T18:55:09Z",
+ "updated": "2026-12-01T19:25:11Z",
  "topics": {
   "football": {
-   "count": 1975,
-   "with_body": 1887,
+   "count": 1971,
+   "with_body": 1883,
    "translated": 907,
-   "foreign": 968
+   "foreign": 965
   },
   "news": {
-   "count": 3821,
-   "with_body": 2648,
-   "translated": 1170,
-   "foreign": 1243
+   "count": 3819,
+   "with_body": 2646,
+   "translated": 1171,
+   "foreign": 1241
   },
   "ai": {
-   "count": 197,
+   "count": 198,
    "with_body": 185,
-   "translated": 141,
-   "foreign": 155
+   "translated": 142,
+   "foreign": 156
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 1.1
+   "seconds": 2.3
   },
   {
    "id": "ynet_sport",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.9
+   "seconds": 1.1
   },
   {
    "id": "scores365",
@@ -57,9 +57,9 @@
    "id": "bbc_fb",
    "name": "BBC Sport",
    "ok": true,
-   "count": 68,
+   "count": 67,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "id": "guardian_fb",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 55,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.2
   },
   {
    "id": "sky_fb",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.0
+   "seconds": 1.1
   },
   {
    "id": "ynet",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "ynet_flash",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "id": "n12",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.7
+   "seconds": 1.3
   },
   {
    "id": "walla",
@@ -123,23 +123,23 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "seconds": 0.7
+   "seconds": 1.1
   },
   {
    "id": "walla_flash",
    "name": "וואלה מבזקים",
    "ok": true,
-   "count": 30,
+   "count": 0,
    "error": null,
-   "seconds": 0.7
+   "seconds": 1.1
   },
   {
    "id": "kan",
    "name": "כאן 11",
    "ok": true,
-   "count": 24,
+   "count": 25,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.4
   },
   {
    "id": "maariv",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.6
+   "seconds": 0.7
   },
   {
    "id": "maariv_flash",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.8
+   "seconds": 1.2
   },
   {
    "id": "bbc",
@@ -195,7 +195,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "geektime",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 3.1
+   "seconds": 2.8
   },
   {
    "id": "techcrunch",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "id": "verge",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "wired",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "decoder",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1434,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.5
   },
   {
    "id": "googleai",
@@ -267,23 +267,28 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   }
  ],
- "new": 43,
- "extracted": 35,
- "clusters": 310,
+ "new": 49,
+ "extracted": 40,
+ "clusters": 308,
  "removed_source_articles": 0,
- "excluded": 20,
- "extract_failed": 3,
+ "excluded": 21,
+ "extract_failed": 5,
  "translate": {
-  "requests": 7,
-  "translated": 30,
-  "tokens": 42877,
-  "errors": [],
+  "requests": 8,
+  "translated": 28,
+  "tokens": 34844,
+  "errors": [
+   "gemini-flash-lite-latest HTTP 503",
+   "gemini-flash-lite-latest HTTP 503",
+   "gemini-flash-latest HTTP 503",
+   "gemini-flash-latest HTTP 503"
+  ],
   "skipped_no_key": false,
-  "pending_after": 158
+  "pending_after": 157
  },
- "pruned_bodies": 45,
- "seconds": 115.1
+ "pruned_bodies": 50,
+ "seconds": 160.6
 }
