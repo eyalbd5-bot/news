@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-05T12:37:34Z",
+ "updated": "2026-12-05T13:07:37Z",
  "topics": {
   "football": {
-   "count": 1946,
-   "with_body": 1855,
-   "translated": 886,
-   "foreign": 919
+   "count": 1947,
+   "with_body": 1856,
+   "translated": 891,
+   "foreign": 923
   },
   "news": {
-   "count": 3699,
-   "with_body": 2610,
-   "translated": 1242,
-   "foreign": 1262
+   "count": 3698,
+   "with_body": 2613,
+   "translated": 1236,
+   "foreign": 1256
   },
   "ai": {
-   "count": 269,
-   "with_body": 256,
-   "translated": 216,
-   "foreign": 219
+   "count": 271,
+   "with_body": 258,
+   "translated": 217,
+   "foreign": 220
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "id": "ynet_sport",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "id": "scores365",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 59,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "id": "sky_fb",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "espn_fb",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "fitalia",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.9
+   "seconds": 1.2
   },
   {
    "id": "ynet",
@@ -115,31 +115,31 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "id": "walla",
    "name": "וואלה",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "seconds": 0.6
+   "seconds": 1.2
   },
   {
    "id": "walla_flash",
    "name": "וואלה מבזקים",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "seconds": 0.5
+   "seconds": 1.1
   },
   {
    "id": "kan",
    "name": "כאן 11",
    "ok": true,
-   "count": 24,
+   "count": 26,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.6
   },
   {
    "id": "maariv",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 1.1
   },
   {
    "id": "maariv_flash",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "id": "bbc",
@@ -163,7 +163,7 @@
    "ok": true,
    "count": 28,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "guardian",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "id": "dw",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 150,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "id": "france24",
@@ -195,7 +195,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "id": "geektime",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 2.4
+   "seconds": 2.8
   },
   {
    "id": "techcrunch",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "decoder",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "id": "ars",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1446,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.5
   },
   {
    "id": "googleai",
@@ -270,20 +270,20 @@
    "seconds": 0.5
   }
  ],
- "new": 19,
- "extracted": 18,
- "clusters": 279,
+ "new": 33,
+ "extracted": 33,
+ "clusters": 280,
  "removed_source_articles": 0,
  "excluded": 25,
  "extract_failed": 0,
  "translate": {
-  "requests": 4,
-  "translated": 12,
-  "tokens": 21450,
+  "requests": 5,
+  "translated": 22,
+  "tokens": 26069,
   "errors": [],
   "skipped_no_key": false,
-  "pending_after": 57
+  "pending_after": 55
  },
- "pruned_bodies": 26,
- "seconds": 75.0
+ "pruned_bodies": 28,
+ "seconds": 75.1
 }
