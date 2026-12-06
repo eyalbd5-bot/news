@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-05T23:59:12Z",
+ "updated": "2026-12-06T00:29:13Z",
  "topics": {
   "football": {
-   "count": 1931,
-   "with_body": 1849,
-   "translated": 898,
-   "foreign": 929
+   "count": 1932,
+   "with_body": 1850,
+   "translated": 900,
+   "foreign": 930
   },
   "news": {
-   "count": 3652,
-   "with_body": 2584,
-   "translated": 1253,
-   "foreign": 1272
+   "count": 3649,
+   "with_body": 2581,
+   "translated": 1250,
+   "foreign": 1269
   },
   "ai": {
    "count": 279,
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "id": "ynet_sport",
@@ -59,7 +59,7 @@
    "ok": true,
    "count": 67,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "id": "guardian_fb",
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 64,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "sky_fb",
@@ -83,7 +83,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "id": "fitalia",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.7
+   "seconds": 1.4
   },
   {
    "id": "ynet",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "walla",
@@ -139,7 +139,7 @@
    "ok": true,
    "count": 22,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "maariv",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.4
+   "seconds": 0.5
   },
   {
    "id": "maariv_flash",
@@ -177,9 +177,9 @@
    "id": "dw",
    "name": "DW",
    "ok": true,
-   "count": 150,
+   "count": 149,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.4
   },
   {
    "id": "france24",
@@ -187,7 +187,7 @@
    "ok": true,
    "count": 24,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "npr",
@@ -200,10 +200,10 @@
   {
    "id": "geektime",
    "name": "גיקטיים",
-   "ok": true,
-   "count": 30,
-   "error": null,
-   "seconds": 2.8
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "seconds": 0.1
   },
   {
    "id": "techcrunch",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "mittr",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "id": "wired",
@@ -235,7 +235,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "id": "decoder",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "id": "ars",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "id": "openai",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1447,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "googleai",
@@ -270,20 +270,20 @@
    "seconds": 0.6
   }
  ],
- "new": 22,
- "extracted": 18,
+ "new": 13,
+ "extracted": 13,
  "clusters": 264,
  "removed_source_articles": 0,
  "excluded": 25,
- "extract_failed": 1,
+ "extract_failed": 0,
  "translate": {
-  "requests": 4,
-  "translated": 15,
-  "tokens": 20454,
+  "requests": 3,
+  "translated": 11,
+  "tokens": 16776,
   "errors": [],
   "skipped_no_key": false,
-  "pending_after": 53
+  "pending_after": 55
  },
- "pruned_bodies": 17,
- "seconds": 64.0
+ "pruned_bodies": 15,
+ "seconds": 50.0
 }
