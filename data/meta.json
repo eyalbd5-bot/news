@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-07T22:17:42Z",
+ "updated": "2026-12-07T22:47:43Z",
  "topics": {
   "football": {
    "count": 2000,
    "with_body": 1926,
-   "translated": 896,
+   "translated": 897,
    "foreign": 951
   },
   "news": {
-   "count": 3584,
-   "with_body": 2491,
-   "translated": 1196,
+   "count": 3583,
+   "with_body": 2490,
+   "translated": 1195,
    "foreign": 1250
   },
   "ai": {
-   "count": 268,
+   "count": 267,
    "with_body": 258,
-   "translated": 208,
-   "foreign": 213
+   "translated": 207,
+   "foreign": 212
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "ynet_sport",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "id": "walla_sport",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 1.5
+   "seconds": 0.6
   },
   {
    "id": "scores365",
@@ -65,7 +65,7 @@
    "id": "guardian_fb",
    "name": "The Guardian",
    "ok": true,
-   "count": 59,
+   "count": 57,
    "error": null,
    "seconds": 0.1
   },
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.0
+   "seconds": 1.2
   },
   {
    "id": "ynet",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "id": "walla",
@@ -123,7 +123,7 @@
    "ok": true,
    "count": 0,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "id": "walla_flash",
@@ -139,7 +139,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "id": "maariv",
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "id": "maariv_flash",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   {
    "id": "bbc",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 150,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "france24",
@@ -195,7 +195,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.0
   },
   {
    "id": "geektime",
@@ -203,7 +203,7 @@
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "id": "techcrunch",
@@ -211,7 +211,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "verge",
@@ -219,7 +219,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "id": "mittr",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "id": "ars",
@@ -270,20 +270,20 @@
    "seconds": 0.5
   }
  ],
- "new": 31,
- "extracted": 27,
- "clusters": 265,
+ "new": 23,
+ "extracted": 18,
+ "clusters": 266,
  "removed_source_articles": 0,
- "excluded": 23,
- "extract_failed": 1,
+ "excluded": 25,
+ "extract_failed": 0,
  "translate": {
-  "requests": 6,
-  "translated": 26,
-  "tokens": 32297,
+  "requests": 5,
+  "translated": 19,
+  "tokens": 28264,
   "errors": [],
   "skipped_no_key": false,
-  "pending_after": 114
+  "pending_after": 115
  },
- "pruned_bodies": 27,
- "seconds": 114.9
+ "pruned_bodies": 23,
+ "seconds": 70.5
 }
