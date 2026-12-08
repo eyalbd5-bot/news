@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08T06:36:20Z",
+ "updated": "2026-12-08T08:24:15Z",
  "topics": {
   "football": {
-   "count": 2000,
-   "with_body": 1929,
-   "translated": 897,
-   "foreign": 951
+   "count": 1994,
+   "with_body": 1920,
+   "translated": 892,
+   "foreign": 953
   },
   "news": {
-   "count": 3547,
-   "with_body": 2480,
-   "translated": 1189,
-   "foreign": 1248
+   "count": 3569,
+   "with_body": 2500,
+   "translated": 1196,
+   "foreign": 1258
   },
   "ai": {
-   "count": 267,
-   "with_body": 258,
-   "translated": 207,
-   "foreign": 212
+   "count": 268,
+   "with_body": 259,
+   "translated": 206,
+   "foreign": 211
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "id": "ynet_sport",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "id": "walla_sport",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "id": "scores365",
@@ -59,15 +59,15 @@
    "ok": true,
    "count": 78,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.9
   },
   {
    "id": "guardian_fb",
    "name": "The Guardian",
    "ok": true,
-   "count": 57,
+   "count": 58,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "sky_fb",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "ynet_flash",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "id": "n12",
@@ -115,7 +115,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.3
+   "seconds": 1.2
   },
   {
    "id": "walla",
@@ -129,9 +129,9 @@
    "id": "walla_flash",
    "name": "וואלה מבזקים",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "seconds": 0.7
+   "seconds": 1.5
   },
   {
    "id": "kan",
@@ -161,9 +161,9 @@
    "id": "bbc",
    "name": "BBC",
    "ok": true,
-   "count": 34,
+   "count": 22,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "id": "guardian",
@@ -171,7 +171,7 @@
    "ok": true,
    "count": 45,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "dw",
@@ -179,7 +179,7 @@
    "ok": true,
    "count": 149,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.3
   },
   {
    "id": "france24",
@@ -203,7 +203,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 2.3
+   "seconds": 2.6
   },
   {
    "id": "techcrunch",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "id": "wired",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 1.0
+   "seconds": 1.1
   },
   {
    "id": "ars",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1447,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "id": "googleai",
@@ -270,22 +270,20 @@
    "seconds": 0.7
   }
  ],
- "new": 106,
- "extracted": 93,
- "clusters": 267,
+ "new": 120,
+ "extracted": 102,
+ "clusters": 273,
  "removed_source_articles": 0,
- "excluded": 24,
- "extract_failed": 2,
+ "excluded": 23,
+ "extract_failed": 6,
  "translate": {
-  "requests": 7,
-  "translated": 27,
-  "tokens": 40108,
-  "errors": [
-   "gemini-flash-lite-latest HTTP 503"
-  ],
+  "requests": 11,
+  "translated": 35,
+  "tokens": 64925,
+  "errors": [],
   "skipped_no_key": false,
-  "pending_after": 119
+  "pending_after": 129
  },
- "pruned_bodies": 116,
- "seconds": 238.1
+ "pruned_bodies": 91,
+ "seconds": 167.6
 }
