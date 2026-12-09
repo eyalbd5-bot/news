@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-09T21:54:30Z",
+ "updated": "2026-12-09T22:24:27Z",
  "topics": {
   "football": {
-   "count": 1996,
-   "with_body": 1906,
-   "translated": 916,
-   "foreign": 978
+   "count": 2004,
+   "with_body": 1914,
+   "translated": 923,
+   "foreign": 986
   },
   "news": {
-   "count": 3472,
-   "with_body": 2414,
-   "translated": 1150,
-   "foreign": 1231
+   "count": 3477,
+   "with_body": 2422,
+   "translated": 1148,
+   "foreign": 1227
   },
   "ai": {
-   "count": 268,
-   "with_body": 255,
-   "translated": 201,
-   "foreign": 212
+   "count": 269,
+   "with_body": 256,
+   "translated": 204,
+   "foreign": 213
   }
  },
  "sources": [
@@ -27,7 +27,7 @@
    "ok": true,
    "count": 53,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "id": "ynet_sport",
@@ -35,7 +35,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "id": "walla_sport",
@@ -43,7 +43,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "id": "scores365",
@@ -51,13 +51,13 @@
    "ok": true,
    "count": 3,
    "error": null,
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "id": "bbc_fb",
    "name": "BBC Sport",
    "ok": true,
-   "count": 75,
+   "count": 68,
    "error": null,
    "seconds": 0.2
   },
@@ -67,7 +67,7 @@
    "ok": true,
    "count": 58,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "sky_fb",
@@ -75,7 +75,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "espn_fb",
@@ -91,7 +91,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 1.0
+   "seconds": 1.4
   },
   {
    "id": "ynet",
@@ -99,7 +99,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "ynet_flash",
@@ -107,7 +107,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "id": "n12",
@@ -115,13 +115,13 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "id": "walla",
    "name": "וואלה",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
    "seconds": 0.9
   },
@@ -129,16 +129,16 @@
    "id": "walla_flash",
    "name": "וואלה מבזקים",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "id": "kan",
    "name": "כאן 11",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": null,
    "seconds": 0.3
   },
   {
@@ -147,7 +147,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.4
+   "seconds": 1.1
   },
   {
    "id": "maariv_flash",
@@ -155,7 +155,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.2
+   "seconds": 1.4
   },
   {
    "id": "bbc",
@@ -200,10 +200,10 @@
   {
    "id": "geektime",
    "name": "גיקטיים",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.0
+   "ok": true,
+   "count": 30,
+   "error": null,
+   "seconds": 2.6
   },
   {
    "id": "techcrunch",
@@ -227,7 +227,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "id": "wired",
@@ -243,7 +243,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "id": "ars",
@@ -251,7 +251,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   {
    "id": "openai",
@@ -259,7 +259,7 @@
    "ok": true,
    "count": 1453,
    "error": null,
-   "seconds": 0.6
+   "seconds": 1.0
   },
   {
    "id": "googleai",
@@ -267,30 +267,23 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.4
   }
  ],
- "new": 23,
- "extracted": 21,
- "clusters": 264,
+ "new": 55,
+ "extracted": 54,
+ "clusters": 268,
  "removed_source_articles": 0,
  "excluded": 27,
- "extract_failed": 0,
+ "extract_failed": 1,
  "translate": {
-  "requests": 4,
-  "translated": 12,
-  "tokens": 17955,
-  "errors": [
-   "gemini-flash-lite-latest HTTP 503",
-   "gemini-flash-lite-latest HTTP 503",
-   "gemini-flash-latest TimeoutError",
-   "gemini-flash-latest TimeoutError",
-   "gemini-flash-latest HTTP 429",
-   "gemini-flash-lite-latest HTTP 503"
-  ],
+  "requests": 8,
+  "translated": 37,
+  "tokens": 44405,
+  "errors": [],
   "skipped_no_key": false,
-  "pending_after": 155
+  "pending_after": 151
  },
- "pruned_bodies": 34,
- "seconds": 295.1
+ "pruned_bodies": 39,
+ "seconds": 137.2
 }
